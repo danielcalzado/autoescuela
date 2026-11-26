@@ -6,6 +6,8 @@
     'license': 'LGPL-3',
     'depends': ['base'],
     'data': [
+        'security/security.xml',
+        'security/ir.model.access.csv',
         'data/autoescuela_sequence.xml',
     ],
     'application': True,

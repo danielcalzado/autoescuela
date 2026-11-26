@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="module_category_autoescuela" model="ir.module.category">
+            <field name="name">Autoescuela</field>
+        </record>
+
+        <record id="group_autoescuela_gestor" model="res.groups">
+            <field name="name">Gestor</field>
+            <field name="category_id" ref="module_category_autoescuela"/>
+            <field name="users" eval="[(4, ref('base.user_admin'))]"/>
+        </record>
+
+        <record id="group_autoescuela_director" model="res.groups">
+            <field name="name">Director</field>
+            <field name="category_id" ref="module_category_autoescuela"/>
+            <field name="implied_ids" eval="[(4, ref('group_autoescuela_gestor'))]"/>
+            <field name="users" eval="[(4, ref('base.user_admin'))]"/>
+        </record>
+    </data>
+</odoo>
