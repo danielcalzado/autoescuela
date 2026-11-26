@@ -27,6 +27,7 @@
 
     <!-- Menús -->
     <menuitem id="menu_autoescuela_root" name="Autoescuela"
+              web_icon="autoescuela,static/description/icon.png"
               groups="group_autoescuela_gestor"/>
 
     <menuitem id="menu_autoescuela_autoescuelas" name="Autoescuelas"
